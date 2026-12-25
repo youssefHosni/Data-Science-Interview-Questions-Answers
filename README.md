@@ -1,6 +1,8 @@
 # Data-Science-Interview-Questions-Answers
 A Curated list of data science interview questions and answers
 
+> **More at [To Data & Beyond](https://todatabeyond.com)**: [articles](https://todatabeyond.com/blog), [books](https://todatabeyond.com/books) and [courses](https://todatabeyond.com/courses) on AI, LLMs and data science from the author of this repository. Interview guides on the site: [machine learning](https://todatabeyond.com/blog/machine-learning-interview-questions-and-answers-for-data-scientists), [deep learning](https://todatabeyond.com/blog/top-deep-learning-interview-questions-and-answers-for-data-scientists), [statistics](https://todatabeyond.com/blog/statistics-interview-questions-and-answers-for-data-scientists), [probability](https://todatabeyond.com/blog/probability-interview-questions-and-answers-for-data-scientists), [Python](https://todatabeyond.com/blog/python-interview-questions-and-answers-for-data-scientists) and [SQL](https://todatabeyond.com/blog/sql-and-database-interview-questions-and-answers-for-data-scientists).
+
 [![GitHub license](https://img.shields.io/github/license/youssefHosni/Data-Science-Interview-Questions-Answers.svg)](https://github.com/youssefHosni/Data-Science-Interview-Questions-Answers/blob/master/LICENSE)
 [![GitHub contributors](https://img.shields.io/github/contributors/youssefHosni/Data-Science-Interview-Questions-Answers.svg)](https://GitHub.com/youssefHosni/Data-Science-Interview-Questions-Answers/graphs/contributors/)
 [![GitHub issues](https://img.shields.io/github/issues/youssefHosni/Data-Science-Interview-Questions-Answers.svg)](https://GitHub.com/youssefHosni/Data-Science-Interview-Questions-Answers/issues/)
@@ -24,10 +26,10 @@ The questions are divided into seven categories:
 
 * [Machine Learning Interview Questions & Answers for Data Scientists](https://github.com/youssefHosni/Data-Science-Interview-Questions-Answers/blob/main/Machine%20Learning%20Interview%20Questions%20%26%20Answers%20for%20Data%20Scientists.md)
 * [Deep Learning Interview Questions & Answers for Data Scientists](https://github.com/youssefHosni/Data-Science-Interview-Questions-Answers/blob/main/Deep%20Learning%20Questions%20&%20Answers%20for%20Data%20Scientists.md)
-* [Top LLM Interview Questions & Answers for Data Scientists](https://levelup.gitconnected.com/top-large-language-models-llms-interview-questions-answers-d7b83f94c4e?sk=ba9875db71eb42aa0c5fa717f2dd7bd0)
-* [Top Computer Vision Interview Questions & Answers for Data Scientists Part 1](https://levelup.gitconnected.com/top-computer-vision-interview-questions-answers-part-1-7eddf45cfdf7?sk=f0b106cf3aab70fa27f07c61d5bc3965)
-* [Top Computer Vision Interview Questions & Answers for Data Scientists Part 2](https://levelup.gitconnected.com/top-computer-vision-interview-questions-answers-part-2-107244fc4289?sk=661863bf1a32af631451c9b43bce8868)
-* [Top Computer Vision Interview Questions & Answers for Data Scientists Part 3](https://levelup.gitconnected.com/top-computer-vision-interview-questions-answers-part-3-1e43909131b2?sk=9a10e41649c4c6a2088903e4d2db2a72)
+* [Top LLM Interview Questions & Answers for Data Scientists](https://todatabeyond.com/blog/top-large-language-models-llms-interview-questions-and-answers)
+* [Top Computer Vision Interview Questions & Answers for Data Scientists Part 1](https://todatabeyond.com/blog/top-computer-vision-interview-questions-and-answers-part-1)
+* [Top Computer Vision Interview Questions & Answers for Data Scientists Part 2](https://todatabeyond.com/blog/top-computer-vision-interview-questions-and-answers-part-2)
+* [Top Computer Vision Interview Questions & Answers for Data Scientists Part 3](https://todatabeyond.com/blog/top-computer-vision-interview-questions-and-answers-part-3)
 * [Statistics Interview Questions & Answers for Data Scientists](https://github.com/youssefHosni/Data-Science-Interview-Questions-Answers/blob/main/Statistics%20Interview%20Questions%20%26%20Answers%20for%20Data%20Scientists.md) 
 * [Probability Interview Questions & Answers for Data Scientists](https://github.com/youssefHosni/Data-Science-Interview-Questions-Answers/blob/main/Probability%20Interview%20Questions%20%26%20Answers%20for%20Data%20Scientists.md) 
 * [Python Interview Questions & Answers for Data Scientists](https://github.com/youssefHosni/Data-Science-Interview-Questions-Answers/blob/main/Python%20Interview%20Questions%20%26%20Answers%20for%20Data%20Scientists.md)
