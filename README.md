@@ -1,6 +1,8 @@
 # Data-Science-Interview-Questions-Answers
 A Curated list of data science interview questions and answers
 
+> **More at [To Data & Beyond](https://todatabeyond.com)**: [articles](https://todatabeyond.com/blog), [books](https://todatabeyond.com/books) and [courses](https://todatabeyond.com/courses) on AI, LLMs and data science from the author of this repository. Interview guides on the site: [machine learning](https://todatabeyond.com/blog/machine-learning-interview-questions-and-answers-for-data-scientists), [deep learning](https://todatabeyond.com/blog/top-deep-learning-interview-questions-and-answers-for-data-scientists), [statistics](https://todatabeyond.com/blog/statistics-interview-questions-and-answers-for-data-scientists), [probability](https://todatabeyond.com/blog/probability-interview-questions-and-answers-for-data-scientists), [Python](https://todatabeyond.com/blog/python-interview-questions-and-answers-for-data-scientists) and [SQL](https://todatabeyond.com/blog/sql-and-database-interview-questions-and-answers-for-data-scientists).
+
 [![GitHub license](https://img.shields.io/github/license/youssefHosni/Data-Science-Interview-Questions-Answers.svg)](https://github.com/youssefHosni/Data-Science-Interview-Questions-Answers/blob/master/LICENSE)
 [![GitHub contributors](https://img.shields.io/github/contributors/youssefHosni/Data-Science-Interview-Questions-Answers.svg)](https://GitHub.com/youssefHosni/Data-Science-Interview-Questions-Answers/graphs/contributors/)
 [![GitHub issues](https://img.shields.io/github/issues/youssefHosni/Data-Science-Interview-Questions-Answers.svg)](https://GitHub.com/youssefHosni/Data-Science-Interview-Questions-Answers/issues/)
